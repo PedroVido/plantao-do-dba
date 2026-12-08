@@ -1,0 +1,38 @@
+Conversão do Blogger: 31 post(s) gravado(s) em posts.
+Posts publicados (sem draft: true), exceto os que eram rascunho no Blogger.
+Ignorados (comentários, páginas, configurações): 7.
+Links entre posts trocados por links internos: 3.
+
+A tecnologia e o assunto foram sugeridos automaticamente, pelo título e pelos marcadores. Confira o cabeçalho de cada post.
+
+2026-04-26  sqlcl-formatando-resultados-com-sqlformat.md  | Oracle / Ferramentas  | marcadores: 21c, sqlcl, JSON, HTML, DELIMITED, INSERT, CSV, DEFAULT, ANSICONSOLE, SQLFORMAT, FIXED, LOADER, MOBAXterm, sqlcli, container, Oracle Linux 8.8, PDB
+2026-04-17  oracle-asm-adicionando-discos-a-um-diskgroup-com-asmlib.md  | Oracle / Alta disponibilidade  | marcadores: ASM, ASMLIB, Diskgroup, Oracle RAC, Adição de Disco, 19c
+2024-07-04  rac-realocar-servicos-scan-em-ambientes-oracle-rac.md  | Oracle / Alta disponibilidade  | marcadores: cluster, relocate, RAC, listener, Oracle RAC, srvctl
+2024-07-01  datapump-performance-exportando-grandes-tabelas-lob-de-maneira-rapida-e-eficiente.md  | Oracle / Performance  | marcadores: clob, performance, oracle, blob, tabelas, perl, datapump, expdp, lob
+2024-08-18  instalando-oracle-database-19c-em-um-oracle-linux-8-8-no-virtual-box-parte-1.md  | Oracle / Administração  | marcadores: OpenSSH, Linux, Oracle Database, Oracle Linux, SELINUX, VirtualBox, SSH, ORL8
+2024-09-10  instalando-oracle-database-19c-em-um-oracle-linux-8-8-no-virtual-box-parte-2.md  | Oracle / Administração  | marcadores: container, CDB, oracle, VirtualBox, Oracle Linux 8.8, listener, DB_RECOVERY_FILE_DEST, PDB, Pluggable Database, FRA, shutdown immediate, startup mount, 19c, Fast Recovery Area
+2026-04-12  oracle-cloud-criando-um-bucket-no-object-storage-e-importando-arquivos.md  | Oracle / Cloud  | marcadores: OCI, Object Storage, Buckets, OCI Console
+2024-07-04  temporary-tablespace-identificando-consultas-consumindo-uma-tablespace-temporaria.md  | Oracle / Administração  | marcadores: temporary, oracle, sort operations, ORA-01652
+2026-03-25  oracle-asm-adicionando-discos-a-um-diskgroup-com-afd.md  | Oracle / Alta disponibilidade  | marcadores: ASMFD, 21c, Adição de Disco, container, Diskgroup, Linux, Oracle Linux 8.8, FIDISK
+2025-12-01  formatando-o-prompt-do-sqlplus.md  | Oracle / Ferramentas  | marcadores: glogin, oracle, sqlplus, script
+2026-11-16  oracle-database-alter-table-move.md  | Oracle / Administração  | marcadores: ALTER TABLE MOVE, Oracle Database, ALTER INDEX, QUOTAS, 12c Release 1, 12c Release 2, 12c
+2026-05-24  oracle-database-password-rollover-time.md  | Oracle / Administração  | marcadores: 19c, 21c, password_rollover_time, profile
+2026-11-10  ora-15137-the-asm-cluster-is-in-rolling-patch-state.md  | Oracle / Alta disponibilidade  | marcadores: ORA-15137, OCR, Oracle RAC, Oracle Database, Oracle Linux 8.8, Rolling Patch State
+2024-07-11  tunning-advisor-performance-criando-e-executando-tunning-tasks-no-sqlplus-em-background.md  | Oracle / Performance  | marcadores: Tunning Advisor, performance, oracle, sql_id, tunning task, background, dbms_sqltune
+2026-10-04  oracle-database-realizando-rotate-de-logs-como-alert.md  | Oracle / Administração  | marcadores: Oracle Database, Oracle Linux, V$DIAG_INFO, Alert rotate, chmod
+2026-04-05  [rascunho no Blogger] oracle-cloud-autonomous-database-adw-or-atp-exportando-dados-para-um-object-store-expdp.md  | Oracle / Cloud
+2026-05-22  oracle-database-inciando-pdbs-automaticamente-apos-o-restart-do-cdb.md  | Oracle / Administração  | marcadores: 21c, CDB, container, oracle, PDB, Pluggable Database
+2026-03-08  dbms-xplan-comparando-planos-no-oracle-database-19c-e-21c-com-compare-plans-compare.md  | Oracle / Performance  | marcadores: 19c, 21c, COMPARE_PLANS, COMPARE_CURSOR, COMPARE_EXPLAIN, Oracle Linux 8.8, performance, sql_id
+2026-05-09  oracle-database-recriando-redolog-files.md  | Oracle / Administração  | marcadores: REDOLOGS, 19c, ARCHIVE_LAG_TARGET, logifle sync, wait events, scripts
+2026-03-21  autonomous-ia-database-on-oracle-cloud-infrastructure-como-acessar-um-autonomous-database.md  | Oracle / Cloud  | marcadores: 26ai, OCI, Oracle Cloud Infrastructure, always free, Autonomous Database, SQLDeveloper
+2025-12-05  sql-calculando-crescimento-e-consumo-de-tablespaces-no-banco-de-dados-oracle.md  | Oracle / Administração  | marcadores: oracle, sql, sqlplus, tablespaces
+2024-07-09  service-listener-como-criar-um-novo-servico-no-listener-em-ambientes-single-instance.md  | Oracle / Administração  | marcadores: DBMS_SERVICE, CREATE_SERVICE, oracle, single instance, service, listener
+2026-04-11  [rascunho no Blogger] oracle-cloud-como-criar-um-object-storage-with-encryption-key.md  | Oracle / Cloud
+2026-11-16  oracle-database-top-temporary-tablespace-consumers-and-tablespace-groups.md  | Oracle / Administração  | marcadores: Temporary Tablespaces, Tablespaces Groups, Oracle Database, sql
+2026-04-26  sqlcl-datapump-operations.md  | Oracle / Ferramentas  | marcadores: sqlcl, sqlcli, datapump, export, import, noexec, 21c, Oracle Linux, Oracle Database, PDB, dba_directories, grant
+2025-12-05  sql-calculando-crescimento-do-banco-de-dados-oracle.md  | Oracle / Administração  | marcadores: oracle, script, sqlplus, sql, crescimento
+2026-05-22  oracle-database-oratop.md  | Oracle / Performance  | marcadores: 21c, oratop, Oracle Linux, performance, monitoramento, Oracle Database
+2026-10-05  oracle-database-adrci-automatic-diagnostic-repository-command-interpreter.md  | Oracle / Ferramentas  | marcadores: adrci, Oracle Database, Oracle Linux, diagnóstico, My Oracle Support, Purge, Incidents, Alert, Problems, Packages, IPS
+2026-04-12  sqlcl-configurando-e-usando-sqlcli-no-windows.md  | Oracle / Ferramentas  | marcadores: sqlcl, oracle, MOBAXterm, conexão, cmd, variável de ambiente, windows, java, jdk
+2026-11-16  oracle-database-26i-new-features-bar-chart-function.md  | Oracle / Administração  | marcadores: Oracle Database, 26i, BAR_CHART
+2026-06-30  oracle-oci-criando-backup-de-um-banco-onpremises-em-um-bucket-na-oci.md  | Oracle / Backup  | marcadores: opclib, Oracle Database, Oracle Linux 8.8, Oracle Cloud Infrastructure, backup, Identity&Securty, OCI Console, 21c, RMAN
