@@ -14,7 +14,7 @@ Blog pessoal sobre banco de dados, com foco em Oracle e Cloud, escrito por Pedro
 - Busca, filtros por tecnologia e por assunto, e fundo animado.
 - Instalável como app no iPhone (Adicionar à Tela de Início), com ícone próprio.
 - Contador de acessos no rodapé.
-- Publicação automática no GitHub Pages a cada `git push`.
+- Publicação automática no Cloudflare Pages a cada `git push`.
 
 ## Como funciona
 
@@ -47,7 +47,7 @@ Enquanto o cabeçalho tiver `draft: true`, o post fica fora do site.
 
 ## Publicar
 
-O repositório tem um workflow em `.github/workflows/deploy.yml`. A cada push na branch `main`, o GitHub Actions roda o build e publica a pasta `dist/` no GitHub Pages.
+O repositório está conectado ao Cloudflare Pages. A cada push na branch `main`, o Cloudflare roda o build e publica o site no domínio.
 
 ```
 git add .
@@ -55,32 +55,11 @@ git commit -m "novo post"
 git push
 ```
 
-Para ativar, vá em **Settings > Pages** e escolha **Source: GitHub Actions**. O guia completo, com domínio próprio, está em [GUIA.md](GUIA.md).
+Configuração do projeto no Cloudflare Pages:
 
-## Estrutura
-
-```
-posts/            um arquivo .md por post
-assets/           foto, selos das certificações, ícones e imagens dos posts
-config.json       nome do blog, perfil, tecnologias e assuntos
-template.html     página (HTML, CSS e JavaScript)
-build.js          gera o dist/index.html
-GUIA.md           guia técnico detalhado
-```
-
-## Ferramentas auxiliares
-
-- `blogger-para-md.js`: converte a exportação do Blogger em posts Markdown.
-- `baixar-imagens.js`: baixa para o projeto as imagens que os posts ainda buscam em servidores externos.
-- `aplicar-revisao.js`: aplica correções ortográficas a partir do `revisao.json`.
-
-## Autor
-
-**Pedro Vido** é DBA Oracle e Multi Cloud na Accenture Brasil, formado pelo Centro Universitário de Jaguariúna e pós-graduado em Banco de Dados Oracle pela Metrocamp em parceria com a IBTA.
-
-- [LinkedIn](https://www.linkedin.com/in/pedrohvido/)
-- [Instagram](https://www.instagram.com/pedrohvido/)
-
-## Licença
-
-Os textos e as imagens dos posts são de autoria de Pedro Vido, todos os direitos reservados. Para reutilizar o conteúdo, entre em contato.
+| Campo | Valor |
+| --- | --- |
+| Build command | `node build.js` |
+| Build output directory | `dist` |
+| Production branch | `main` |
+| Variável de ambiente (se o build falhar por
