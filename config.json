@@ -1,0 +1,126 @@
+{
+  "name": "Plantão do DBA - Pedro Vido",
+  "author": "Pedro Vido",
+  "techs": [
+    {
+      "name": "Oracle",
+      "hue": 5,
+      "blurb": "Otimizador, estatísticas, RMAN e Data Guard."
+    },
+    {
+      "name": "PostgreSQL",
+      "hue": 210,
+      "blurb": "MVCC, vacuum, replicação lógica e física."
+    },
+    {
+      "name": "MySQL",
+      "hue": 30,
+      "blurb": "InnoDB, replicação, binlog e InnoDB Cluster."
+    },
+    {
+      "name": "SQL Server",
+      "hue": 350,
+      "blurb": "Query Store, Always On e planos de execução."
+    },
+    {
+      "name": "MongoDB",
+      "hue": 140,
+      "blurb": "Índices, agregações, replica sets e sharding."
+    }
+  ],
+  "topics": [
+    "Performance",
+    "Backup",
+    "Alta disponibilidade",
+    "Administração",
+    "Cloud",
+    "Ferramentas",
+    "Replicação"
+  ],
+  "roadmap": [
+    {
+      "t": "SQL e modelagem",
+      "d": "Joins, índices, normalização e leitura de esquemas que você não desenhou."
+    },
+    {
+      "t": "Arquitetura interna",
+      "d": "Memória, redo e WAL, páginas, locks. Sem isso, todo diagnóstico vira chute."
+    },
+    {
+      "t": "Backup e recuperação",
+      "d": "Estratégia, janela de restauração e o teste periódico de restore.",
+      "topic": "Backup"
+    },
+    {
+      "t": "Replicação e alta disponibilidade",
+      "d": "Réplicas, failover, quorum e o que acontece quando o primário cai.",
+      "topic": "Alta disponibilidade"
+    },
+    {
+      "t": "Performance e tuning",
+      "d": "Planos de execução, estatísticas, espera e consumo de recursos.",
+      "topic": "Performance"
+    },
+    {
+      "t": "Automação e cloud",
+      "d": "Infraestrutura como código, monitoramento e serviços gerenciados."
+    }
+  ],
+  "profile": {
+    "photo": "assets/foto.jpg",
+    "role": "Administrador de banco de dados",
+    "years": 9,
+    "bio": [
+      "Formado pelo Centro Universitário de Jaguariúna - SP e Pós-graduado em Banco de dados Oracle pela Metrocamp em parceria com a IBTA.",
+      "Ingressou na Tecnologia da Informação em 2015 como Analista de Suporte em COMEX, onde conheceu a área de Database. Tenho 9 anos de experiência como DBA Oracle, em projetos de alta criticidade como: Equatorial Energia, Sodexo, Grupo Ipiranga, SKY TV, Banco PNB Cardif, Banco Sura, Banco Original entre outros.",
+      "Hoje atua como DBA Oracle e Multi Cloud na Accenture Brasil. Se tornou Oracle ACE Associate em 2026."
+    ],
+    "certifications": [
+      {
+        "name": "Oracle ACE Associate",
+        "issuer": "Oracle",
+        "year": "2026",
+        "badge": "assets/badges/oracle-ace-associate-2026.png",
+        "url": ""
+      },
+      {
+        "name": "Oracle Cloud Data Management Foundations Associate",
+        "issuer": "Oracle",
+        "year": "2023",
+        "badge": "assets/badges/oracle-cloud-data-management-foundations-2023.png",
+        "url": ""
+      },
+      {
+        "name": "Oracle Cloud Infrastructure Foundations Associate",
+        "issuer": "Oracle",
+        "year": "2023",
+        "badge": "assets/badges/oci-foundations-associate-2023.png",
+        "url": ""
+      },
+      {
+        "name": "Oracle Cloud Infrastructure AI Foundations Associate",
+        "issuer": "Oracle",
+        "year": "2023",
+        "badge": "assets/badges/oci-ai-foundations-associate-2023.png",
+        "url": ""
+      },
+      {
+        "name": "Oracle Autonomous Database Cloud Specialist",
+        "issuer": "Oracle",
+        "year": "2021",
+        "badge": "assets/badges/autonomous-database-cloud-specialist-2021.png",
+        "url": ""
+      }
+    ],
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/pedrohvido/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/pedrohvido/"
+      }
+    ]
+  }
+}
