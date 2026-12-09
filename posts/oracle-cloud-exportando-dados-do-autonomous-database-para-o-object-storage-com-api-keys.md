@@ -314,6 +314,8 @@ Neste post vimos como preparar o ambiente e executar export operations em um ADB
 - Criação de API Keys
 - Execução do export com Data Pump
 
+**Próximo post:** [Oracle Cloud: importando dados no Autonomous Database a partir do Object Storage com API Keys](#post-oracle-cloud-importando-dados-no-autonomous-database-a-partir-do-object-storage-com-api-keys). Nele usamos o dump gerado aqui para importar a tabela com `impdp` e `remap_table`.
+
 ## Referências
 
 - [Oracle Cloud : Autonomous Database (ADW or ATP) - Export Data to an Object Store (expdp) - ORACLE-BASE](https://oracle-base.com/articles/21c/oracle-cloud-autonomous-data-warehouse-export-data-to-object-store-expdp)
