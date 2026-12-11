@@ -317,7 +317,7 @@ var POSTS = __POSTS__;
   var state = { tech: "", topic: "", q: "" };
   var $ = function (id) { return document.getElementById(id); };
   TECHS = TECHS.filter(function (x) { return POSTS.some(function (p) { return p.tech === x.name; }); });
-  TOPICS = TOPICS.filter(function (x) { return POSTS.some(function (p) { return p.topic === x; }); });
+  TOPICS = TOPICS.filter(function (x) { return POSTS.some(function (p) { return p.topics.indexOf(x) !== -1; }); });
   var techHue = {}; TECHS.forEach(function (t) { techHue[t.name] = t.hue; }); techHue["Geral"] = 190;
 
   POSTS.sort(function (a, b) { return a.date < b.date ? 1 : -1; });
@@ -349,7 +349,7 @@ var POSTS = __POSTS__;
     var html = '<span class="lbl">' + label + '</span>';
     html += '<button class="chip" type="button" data-k="' + key + '" data-v="" aria-pressed="' + (state[key] === "") + '">Todos <small>' + POSTS.length + '</small></button>';
     items.forEach(function (it) {
-      var n = count(function (p) { return (key === "tech" ? p.tech : p.topic) === it; });
+      var n = count(function (p) { return key === "tech" ? p.tech === it : p.topics.indexOf(it) !== -1; });
       html += '<button class="chip" type="button" data-k="' + key + '" data-v="' + it + '" aria-pressed="' + (state[key] === it) + '">' + (withDot ? dot(it) : "") + it + ' <small>' + n + '</small></button>';
     });
     el.innerHTML = html;
@@ -362,13 +362,13 @@ var POSTS = __POSTS__;
     var q = state.q.trim().toLowerCase();
     var res = POSTS.filter(function (p) {
       if (state.tech && p.tech !== state.tech) return false;
-      if (state.topic && p.topic !== state.topic) return false;
+      if (state.topic && p.topics.indexOf(state.topic) === -1) return false;
       if (!q) return true;
       return (p.title + " " + p.summary + " " + p.tech + " " + p.topic + " " + p.body.replace(/<[^>]+>/g, " ")).toLowerCase().indexOf(q) !== -1;
     });
     $("list").innerHTML = res.map(function (p) {
       return '<a class="row" href="#post-' + p.slug + '"><div class="meta">' + fmtDate(p.date) + '<br>' + minutes(p) + ' min de leitura</div>' +
-        '<div><h3>' + p.title + '</h3><p>' + p.summary + '</p><div class="tags"><span>' + dot(p.tech) + p.tech + '</span><span>' + p.topic + '</span></div></div></a>';
+        '<div><h3>' + p.title + '</h3><p>' + p.summary + '</p><div class="tags"><span>' + dot(p.tech) + p.tech + '</span>' + p.topics.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</div></div></a>';
     }).join("");
     $("empty").hidden = res.length > 0;
   }
@@ -429,7 +429,7 @@ var POSTS = __POSTS__;
     var p = POSTS[i];
     document.title = p.title + " · " + CONFIG.name;
     $("pTitle").textContent = p.title;
-    $("pMeta").innerHTML = '<span>' + fmtDate(p.date) + '</span><span>' + minutes(p) + ' min de leitura</span><span>' + dot(p.tech) + ' ' + p.tech + '</span><span>' + p.topic + '</span><span>' + CONFIG.author + '</span>';
+    $("pMeta").innerHTML = '<span>' + fmtDate(p.date) + '</span><span>' + minutes(p) + ' min de leitura</span><span>' + dot(p.tech) + ' ' + p.tech + '</span>' + p.topics.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '<span>' + CONFIG.author + '</span>';
     $("pBody").innerHTML = p.body;
     enhanceCode($("pBody"));
     var newer = POSTS[i - 1], older = POSTS[i + 1];

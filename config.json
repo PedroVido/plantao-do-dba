@@ -35,16 +35,20 @@
     "Administração",
     "Cloud",
     "Ferramentas",
-    "Replicação"
+    "Replicação",
+    "SQL e modelagem",
+    "Arquitetura interna"
   ],
   "roadmap": [
     {
       "t": "SQL e modelagem",
-      "d": "Joins, índices, normalização e leitura de esquemas que você não desenhou."
+      "d": "Joins, índices, normalização e leitura de esquemas que você não desenhou.",
+      "topic": "SQL e modelagem"
     },
     {
       "t": "Arquitetura interna",
-      "d": "Memória, redo e WAL, páginas, locks. Sem isso, todo diagnóstico vira chute."
+      "d": "Memória, redo e WAL, páginas, locks. Sem isso, todo diagnóstico vira chute.",
+      "topic": "Arquitetura interna"
     },
     {
       "t": "Backup e recuperação",

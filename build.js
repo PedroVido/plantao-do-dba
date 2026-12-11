@@ -141,14 +141,19 @@ function parsePost(file) {
   if (meta.tech !== "Geral" && !config.techs.some(function (t) { return t.name === meta.tech; })) {
     console.warn("Aviso: " + file + ": a tecnologia '" + meta.tech + "' não está em config.json e não aparecerá nos filtros.");
   }
-  if (config.topics.indexOf(meta.topic) === -1) {
-    console.warn("Aviso: " + file + ": o assunto '" + meta.topic + "' não está em config.json e não aparecerá nos filtros.");
-  }
+  /* "topic" aceita vários assuntos separados por vírgula: topic: SQL e modelagem, Performance */
+  const topics = meta.topic.split(",").map(function (x) { return x.trim(); }).filter(Boolean);
+  topics.forEach(function (t) {
+    if (config.topics.indexOf(t) === -1) {
+      console.warn("Aviso: " + file + ": o assunto '" + t + "' não está em config.json e não aparecerá nos filtros.");
+    }
+  });
 
   return {
     slug: slug,
     tech: meta.tech,
-    topic: meta.topic,
+    topic: topics.join(", "),
+    topics: topics,
     date: meta.date,
     title: meta.title,
     summary: meta.summary,
