@@ -2,7 +2,7 @@
 title: "MySQL: índices e EXPLAIN para começar a investigar consultas lentas"
 date: 2026-12-09
 tech: MySQL
-topic: Performance
+topic: SQL e modelagem, Performance
 summary: "Como criar índices, ler o EXPLAIN, ativar o slow query log e evitar os erros mais comuns que impedem o MySQL de usar um índice."
 ---
 

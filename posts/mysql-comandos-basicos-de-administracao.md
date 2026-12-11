@@ -2,7 +2,7 @@
 title: "MySQL: comandos básicos de administração para o dia a dia"
 date: 2026-12-09
 tech: MySQL
-topic: Administração
+topic: Administração, SQL e modelagem
 summary: "Os comandos que todo DBA MySQL usa o tempo todo: conectar, listar bancos e tabelas, ver sessões em execução, consultar variáveis e medir o tamanho dos bancos."
 ---
 
